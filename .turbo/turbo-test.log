@@ -1,0 +1,20 @@
+$ vitest run
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/Stanley/Desktop/Ridon/apps/api[39m
+
+ [32m✓[39m src/services/matching.service.test.ts [2m([22m[2m4 tests[22m[2m)[22m[90m 11[2mms[22m[39m
+ [32m✓[39m src/services/ai.service.test.ts [2m([22m[2m5 tests[22m[2m)[22m[90m 11[2mms[22m[39m
+ [32m✓[39m src/services/payment.service.test.ts [2m([22m[2m4 tests[22m[2m)[22m[90m 244[2mms[22m[39m
+ [32m✓[39m src/services/fare.service.test.ts [2m([22m[2m4 tests[22m[2m)[22m[90m 7[2mms[22m[39m
+ [32m✓[39m src/lib/jwt.test.ts [2m([22m[2m2 tests[22m[2m)[22m[90m 278[2mms[22m[39m
+ [32m✓[39m src/lib/money.test.ts [2m([22m[2m6 tests[22m[2m)[22m[90m 12[2mms[22m[39m
+ [32m✓[39m src/lib/password.test.ts [2m([22m[2m3 tests[22m[2m)[22m[33m 1625[2mms[22m[39m
+   [33m[2m✓[22m[39m password hashing[2m > [22mproduces a hash that differs from the plaintext [33m350[2mms[22m[39m
+   [33m[2m✓[22m[39m password hashing[2m > [22mverifies a correct password [33m641[2mms[22m[39m
+   [33m[2m✓[22m[39m password hashing[2m > [22mrejects an incorrect password [33m632[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m      Tests [22m [1m[32m28 passed[39m[22m[90m (28)[39m
+[2m   Start at [22m 19:42:33
+[2m   Duration [22m 4.05s[2m (transform 509ms, setup 0ms, collect 661ms, tests 2.19s, environment 3ms, prepare 1.93s)[22m
+
