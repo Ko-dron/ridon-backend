@@ -1,0 +1,4 @@
+# Standalone repo (not a monorepo). Carries pnpm install settings that
+# pnpm 10+ no longer reads from package.json.
+allowBuilds:
+  esbuild: true
